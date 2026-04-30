@@ -68,7 +68,7 @@ scored.sort(key = lambda x: x[1], reverse=True)
 print(f"Found {len(unique)} packages")
 
 #>10 packages
-if len(sorted) >= 10:
+if len(scored) >= 10:
     for i in range(10):
         print(scored[i][0])
 
