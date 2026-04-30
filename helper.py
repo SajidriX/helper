@@ -60,7 +60,7 @@ for pkg in packages:
 scored = []
 for pkg in unique:
     k = get_k_sim(bad_command,pkg)
-    scored.append((pkg,k))
+    scored.append((pkg,k))#adding pairs
 
 scored.sort(key = lambda x: x[1], reverse=True)
 
@@ -76,9 +76,10 @@ if len(scored) >= 10:
 
     want = input("Wanna see more? [y/N] ")
 
-    if want == "y":
-        for j in range(len(scored)):
-            print(scored[i][0])
+    #printing other packages
+    if want.lower() == 'y':
+        for j in range(10, len(scored)):   
+            print(scored[j][0])
 
 #<10 packages
 else:
